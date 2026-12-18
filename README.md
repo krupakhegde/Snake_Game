@@ -21,8 +21,10 @@ food, in which case the snake grows. The game ends if the head leaves the
 window (wall) or hits the body.
 
 ## What I learned
-- the capitalisation caused error in running, the indentation of pygame.quit()
-- A duplicated insert line made the game end on the first frame, because the head was already in the snake
+- A capitalisation mistake (pygame.keydown instead of pygame.KEYDOWN) caused an AttributeError, which taught me that Python is case-sensitive and to read the last line of an error first.
+- pygame.quit() indented inside the loop shut pygame down after one frame, which showed me how indentation decides what runs inside a loop.
+- A duplicated insert line made the game end on the first frame, because the new head was already in the snake when I checked for collisions. I fixed it by checking first and inserting after.
+- I refactored the game into small functions (update, draw, turn) so that each does one job.
 
 ## Known limitations and next steps
 - Two quick key presses in one frame can still reverse the snake
