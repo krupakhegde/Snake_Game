@@ -7,7 +7,7 @@ A classic Snake game built to practise Python fundamentals.
 ## Features
 - Arrow-key controls snake's movement with protection against 180-degree turns
 - Food spawning at random positions (never on the snake)
-- Constant Score display, game over screen, and restarts with Space button
+- On-screen score display, game over screen, and restarts with Space button
 
 ## How to run
 1. Install Python 3.10 or newer
